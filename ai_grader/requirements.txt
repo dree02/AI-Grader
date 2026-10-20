@@ -3,3 +3,4 @@ PyMuPDF
 pillow
 google-genai
 opencv-python
+reportlab
