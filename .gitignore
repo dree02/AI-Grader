@@ -5,3 +5,9 @@ test_data/
 *.pyc
 __pycache__/
 api_keys.txt
+.DS_Store
+.idea/
+venv/
+ai_grader/venv/
+backend/server
+*.log
